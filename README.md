@@ -8,7 +8,6 @@ Mostly **C++, C# and Python**, with some **JavaScript**. My latest project, Spra
 
 - **[Sprawl](https://github.com/No-Half-Measures/Sprawl)** — See what's taking up space on your Windows drives. Disk scanning, interactive treemaps, saved scans and change tracking, built with Rust, Tauri and React.
 - **Mailtide** — An email client exploring personalisation, usability and greater control over your inbox. In development.
-- **Serafin** — An experimental AI virtual personality exploring conversation, behaviour and interaction with games. In development.
 
 ## Earlier projects
 
