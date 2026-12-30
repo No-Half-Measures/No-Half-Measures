@@ -6,8 +6,9 @@ Mostly **C++, C# and Python**, with some **JavaScript**. I also use **Rust, Taur
 
 ## What I'm building
 
-- **[Sprawl](https://github.com/No-Half-Measures/Sprawl)** — See what's taking up space on your Windows drives. Disk scanning, interactive treemaps, saved scans and change tracking, built with Rust, Tauri and React.
+- **[No Half Measures Stack](https://github.com/No-Half-Measures/No-Half-Measures-Stack)** — A collection of skills for coding agents. Game Dashboard tracks development and playtest feedback. Make No Mistakes checks fixes, runs regression tests and reviews code.
 - **[Trellis](https://github.com/No-Half-Measures/Trellis)** — A visual Git client for Windows. Explore branch history, stage individual lines and resolve merge conflicts. Built with Rust, Tauri 2, React and TypeScript.
+- **[Sprawl](https://github.com/No-Half-Measures/Sprawl)** — See what's taking up space on your Windows drives. Disk scanning, interactive treemaps, saved scans and change tracking, built with Rust, Tauri and React.
 
 ## Earlier projects
 
