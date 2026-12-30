@@ -2,12 +2,12 @@
 
 Self-taught developer based in the UK. I enjoy building useful tools, experimenting with ideas and figuring out how things work.
 
-Mostly **C++, C# and Python**, with some **JavaScript**. My latest project, Sprawl, also takes me into **Rust, React and Tauri**.
+Mostly **C++, C# and Python**, with some **JavaScript**. I also use **Rust, Tauri, React and TypeScript** to build Windows desktop apps.
 
 ## What I'm building
 
 - **[Sprawl](https://github.com/No-Half-Measures/Sprawl)** — See what's taking up space on your Windows drives. Disk scanning, interactive treemaps, saved scans and change tracking, built with Rust, Tauri and React.
-- **Mailtide** — An email client exploring personalisation, usability and greater control over your inbox. In development.
+- **[Trellis](https://github.com/No-Half-Measures/Trellis)** — A visual Git client for Windows. Explore branch history, stage individual lines and resolve merge conflicts. Built with Rust, Tauri 2, React and TypeScript.
 
 ## Earlier projects
 
